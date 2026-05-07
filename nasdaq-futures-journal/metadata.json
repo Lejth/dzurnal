@@ -1,0 +1,6 @@
+{
+  "name": "Nasdaq Futures Journal",
+  "description": "A high-performance trading journal for Nasdaq futures with monthly/yearly win-rate tracking, PnL visualization, and AI-powered performance summaries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
